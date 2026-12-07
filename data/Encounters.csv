@@ -1,0 +1,1201 @@
+EncounterID,PatientID,Date,Department,Status,WaitMinutes,Charges,Payments,Denied
+1,P0105,2025-11-24,Cardiology,Completed,74,683,472.54,0
+2,P0239,2025-02-14,Neurology,Completed,69,181,0,1
+3,P0285,2025-11-05,Cardiology,Completed,5,1236,969.97,0
+4,P0105,2025-03-23,Pediatrics,Completed,16,438,385.02,0
+5,P0471,2025-07-14,Cardiology,Completed,73,824,735.12,0
+6,P0371,2025-03-05,Pediatrics,Completed,29,720,601.6,0
+7,P0239,2025-12-27,Cardiology,Completed,17,586,554.1,0
+8,P0687,2025-07-14,Orthopedics,Completed,39,867,655.96,0
+9,P0474,2025-12-26,Cardiology,Completed,53,470,340.02,0
+10,P0235,2025-05-19,Neurology,Completed,9,784,692.12,0
+11,P0323,2025-06-11,Pediatrics,Completed,32,552,452.73,0
+12,P0575,2025-12-02,Pediatrics,Completed,73,1059,732.71,0
+13,P0142,2025-05-15,Neurology,Completed,70,1315,941.27,0
+14,P0697,2025-09-10,Cardiology,Completed,59,344,240.11,0
+15,P0567,2025-11-02,Cardiology,Completed,6,1340,1083.7,0
+16,P0349,2025-12-15,Cardiology,Completed,19,1219,1073.43,0
+17,P0270,2025-05-31,Pediatrics,Completed,69,126,115.01,0
+18,P0306,2025-04-02,Neurology,No-show,,0,0,0
+19,P0544,2025-11-24,Neurology,Completed,5,433,302.44,0
+20,P0315,2025-11-03,Orthopedics,Completed,35,349,318.85,0
+21,P0088,2025-01-30,Primary Care,Cancelled,,0,0,0
+22,P0129,2025-09-06,Cardiology,No-show,,0,0,0
+23,P0541,2025-03-07,Pediatrics,No-show,,0,0,0
+24,P0206,2025-11-07,Pediatrics,No-show,,0,0,0
+25,P0449,2025-06-09,Pediatrics,No-show,,0,0,0
+26,P0022,2025-09-22,Pediatrics,Completed,75,580,0,1
+27,P0070,2025-04-28,Neurology,Completed,9,265,176.93,0
+28,P0136,2025-06-19,Cardiology,Completed,65,690,492.85,0
+29,P0675,2025-05-05,Pediatrics,Completed,60,509,0,1
+30,P0101,2025-07-01,Pediatrics,Completed,12,230,217.41,0
+31,P0460,2025-07-26,Orthopedics,Completed,22,343,242.52,0
+32,P0564,2025-08-05,Primary Care,Completed,17,631,424.42,0
+33,P0243,2025-01-26,Neurology,Cancelled,,0,0,0
+34,P0169,2025-03-27,Pediatrics,Completed,53,557,512.85,0
+35,P0570,2025-01-02,Pediatrics,Completed,67,1051,902.79,0
+36,P0322,2025-03-21,Primary Care,Completed,12,239,194.23,0
+37,P0083,2025-01-26,Neurology,Completed,28,1207,1132.45,0
+38,P0584,2025-02-05,Neurology,Completed,36,601,560.42,0
+39,P0536,2025-10-24,Neurology,Completed,45,287,236.8,0
+40,P0688,2025-05-14,Primary Care,Completed,43,763,586.55,0
+41,P0010,2025-08-23,Orthopedics,No-show,,0,0,0
+42,P0076,2025-08-23,Neurology,No-show,,0,0,0
+43,P0251,2025-10-03,Primary Care,Completed,52,391,357.48,0
+44,P0670,2025-05-26,Primary Care,Completed,72,1232,1026.88,0
+45,P0119,2025-01-05,Neurology,Completed,18,332,229.18,0
+46,P0650,2025-10-11,Primary Care,Completed,38,1358,1022.39,0
+47,P0434,2025-09-16,Pediatrics,Completed,40,224,0,1
+48,P0453,2025-01-23,Cardiology,Completed,75,387,281.96,0
+49,P0153,2025-12-28,Pediatrics,Completed,74,349,0,1
+50,P0374,2025-01-19,Orthopedics,Completed,10,423,280.26,0
+51,P0417,2025-07-03,Primary Care,Completed,24,330,269.93,0
+52,P0423,2025-05-02,Primary Care,No-show,,0,0,0
+53,P0686,2025-01-13,Primary Care,Completed,36,800,618.81,0
+54,P0482,2025-05-17,Primary Care,Completed,33,341,225.61,0
+55,P0409,2025-04-13,Pediatrics,Completed,47,586,496.93,0
+56,P0657,2025-05-23,Cardiology,No-show,,0,0,0
+57,P0268,2025-09-18,Pediatrics,Completed,27,1218,801.79,0
+58,P0322,2025-10-25,Orthopedics,Completed,60,1341,1164.74,0
+59,P0447,2025-11-07,Neurology,Completed,5,1300,862.31,0
+60,P0681,2025-09-24,Neurology,Completed,47,523,350.93,0
+61,P0317,2025-11-16,Orthopedics,Completed,57,375,277.54,0
+62,P0389,2025-06-17,Pediatrics,Completed,27,1255,974.05,0
+63,P0216,2025-11-12,Neurology,Completed,60,1242,920.52,0
+64,P0524,2025-10-24,Neurology,Completed,65,1072,914.08,0
+65,P0241,2025-03-28,Cardiology,Completed,44,1388,1242.99,0
+66,P0075,2025-04-26,Primary Care,Completed,63,214,169.6,0
+67,P0672,2025-08-01,Neurology,Completed,5,906,655.21,0
+68,P0125,2025-02-24,Pediatrics,Completed,63,1180,964.32,0
+69,P0454,2025-03-10,Pediatrics,Completed,69,1264,1181.86,0
+70,P0266,2025-08-07,Neurology,Completed,36,445,352.62,0
+71,P0451,2025-11-23,Orthopedics,Completed,14,1187,856.75,0
+72,P0155,2025-05-27,Primary Care,Completed,34,774,521.81,0
+73,P0478,2025-07-16,Primary Care,Completed,58,251,188.07,0
+74,P0599,2025-02-01,Primary Care,Cancelled,,0,0,0
+75,P0390,2025-12-23,Cardiology,Cancelled,,0,0,0
+76,P0400,2025-09-02,Cardiology,No-show,,0,0,0
+77,P0500,2025-08-03,Neurology,Completed,33,1238,1138.15,0
+78,P0415,2025-05-20,Pediatrics,Completed,26,916,782.03,0
+79,P0404,2025-08-28,Primary Care,No-show,,0,0,0
+80,P0473,2025-10-31,Neurology,Completed,28,291,201,0
+81,P0389,2025-01-26,Orthopedics,Completed,40,553,415.44,0
+82,P0553,2025-08-04,Orthopedics,Cancelled,,0,0,0
+83,P0032,2025-01-27,Orthopedics,Completed,36,260,219.84,0
+84,P0578,2025-04-13,Cardiology,Completed,32,608,517.31,0
+85,P0118,2025-08-27,Orthopedics,Completed,25,463,434.81,0
+86,P0385,2025-06-09,Cardiology,Completed,55,758,699.19,0
+87,P0309,2025-04-12,Cardiology,Completed,20,617,0,1
+88,P0664,2025-10-17,Cardiology,Completed,48,997,668.67,0
+89,P0371,2025-01-07,Pediatrics,Cancelled,,0,0,0
+90,P0667,2025-11-22,Pediatrics,Completed,39,1011,815.4,0
+91,P0275,2025-11-12,Neurology,Completed,46,1072,931.9,0
+92,P0625,2025-05-06,Cardiology,Completed,53,1043,823.36,0
+93,P0265,2025-06-22,Cardiology,Completed,48,785,560.2,0
+94,P0196,2025-05-24,Neurology,Completed,15,685,551.42,0
+95,P0503,2025-05-04,Pediatrics,Completed,62,612,516.39,0
+96,P0596,2025-01-09,Cardiology,Completed,52,948,703.28,0
+97,P0361,2025-08-31,Neurology,Completed,63,991,807.78,0
+98,P0549,2025-05-19,Orthopedics,Completed,28,367,273.29,0
+99,P0538,2025-04-09,Primary Care,Completed,41,686,646.89,0
+100,P0547,2025-02-21,Primary Care,Completed,21,859,562,0
+101,P0130,2025-05-21,Cardiology,No-show,,0,0,0
+102,P0452,2025-11-23,Pediatrics,Completed,48,145,114.67,0
+103,P0067,2025-04-05,Cardiology,Completed,56,1098,0,1
+104,P0312,2025-09-09,Cardiology,Completed,15,229,204.58,0
+105,P0232,2025-05-08,Cardiology,Completed,71,972,862.38,0
+106,P0603,2025-07-14,Pediatrics,No-show,,0,0,0
+107,P0213,2025-08-08,Orthopedics,Completed,32,243,211.9,0
+108,P0419,2025-05-16,Cardiology,Completed,62,475,331.06,0
+109,P0465,2025-12-19,Neurology,Completed,14,186,160.35,0
+110,P0641,2025-12-18,Primary Care,No-show,,0,0,0
+111,P0273,2025-10-29,Primary Care,Completed,23,1235,857.95,0
+112,P0296,2025-02-06,Cardiology,Completed,61,749,672.06,0
+113,P0506,2025-03-05,Pediatrics,Completed,61,944,755.33,0
+114,P0027,2025-02-11,Neurology,Completed,16,1004,834.44,0
+115,P0276,2025-04-28,Neurology,Completed,10,162,137.97,0
+116,P0600,2025-03-31,Pediatrics,Completed,60,1025,722.06,0
+117,P0419,2025-11-22,Pediatrics,No-show,,0,0,0
+118,P0296,2025-06-20,Orthopedics,Completed,56,449,385.29,0
+119,P0414,2025-10-09,Cardiology,Completed,70,764,523.17,0
+120,P0511,2025-01-01,Neurology,Completed,61,231,175.22,0
+121,P0497,2025-01-27,Primary Care,Completed,20,388,303.2,0
+122,P0418,2025-01-15,Neurology,Completed,16,444,290.42,0
+123,P0299,2025-04-26,Cardiology,Completed,70,360,250.63,0
+124,P0565,2025-12-28,Orthopedics,Completed,23,1108,801.22,0
+125,P0140,2025-07-16,Primary Care,No-show,,0,0,0
+126,P0274,2025-02-05,Orthopedics,Completed,5,969,858.84,0
+127,P0676,2025-05-25,Orthopedics,Cancelled,,0,0,0
+128,P0557,2025-09-08,Primary Care,Completed,53,1111,906.1,0
+129,P0245,2025-08-22,Orthopedics,Cancelled,,0,0,0
+130,P0485,2025-10-20,Pediatrics,Completed,53,961,0,1
+131,P0340,2025-07-17,Primary Care,Completed,17,195,183.22,0
+132,P0148,2025-08-14,Cardiology,Completed,57,1055,0,1
+133,P0666,2025-12-02,Primary Care,Completed,15,662,567.87,0
+134,P0500,2025-06-18,Neurology,Completed,74,768,703.67,0
+135,P0445,2025-01-19,Neurology,Completed,17,708,618.81,0
+136,P0058,2025-11-21,Cardiology,Completed,42,733,486.56,0
+137,P0185,2025-07-03,Orthopedics,Completed,26,620,508.26,0
+138,P0598,2025-03-31,Cardiology,Completed,23,903,652.19,0
+139,P0477,2025-04-29,Pediatrics,Completed,41,1061,692.64,0
+140,P0307,2025-12-13,Neurology,Completed,59,1024,969.01,0
+141,P0495,2025-12-20,Orthopedics,Completed,18,738,564.87,0
+142,P0023,2025-05-02,Pediatrics,Completed,55,1297,1115.14,0
+143,P0294,2025-05-21,Cardiology,Completed,34,220,192.18,0
+144,P0676,2025-11-07,Orthopedics,Completed,22,509,434.34,0
+145,P0317,2025-11-18,Cardiology,No-show,,0,0,0
+146,P0303,2025-08-14,Cardiology,Completed,46,389,0,1
+147,P0514,2025-08-01,Primary Care,Completed,39,1224,929.94,0
+148,P0303,2025-03-26,Orthopedics,No-show,,0,0,0
+149,P0693,2025-06-23,Cardiology,Completed,55,274,257.55,0
+150,P0550,2025-10-13,Orthopedics,Completed,20,928,0,1
+151,P0381,2025-08-21,Orthopedics,Completed,18,656,588.25,0
+152,P0625,2025-12-12,Primary Care,Completed,33,1388,1135.97,0
+153,P0419,2025-11-28,Cardiology,Completed,19,1070,792.5,0
+154,P0505,2025-03-13,Cardiology,No-show,,0,0,0
+155,P0687,2025-03-01,Cardiology,Completed,74,1220,959.03,0
+156,P0502,2025-08-03,Neurology,Completed,57,436,369.06,0
+157,P0372,2025-05-24,Cardiology,Completed,17,564,527.43,0
+158,P0283,2025-12-18,Orthopedics,Completed,29,854,0,1
+159,P0022,2025-03-04,Pediatrics,Completed,11,554,459.35,0
+160,P0211,2025-06-20,Primary Care,No-show,,0,0,0
+161,P0152,2025-02-05,Neurology,Completed,5,562,404.58,0
+162,P0179,2025-05-22,Primary Care,No-show,,0,0,0
+163,P0332,2025-02-26,Cardiology,Completed,7,853,615.34,0
+164,P0488,2025-03-31,Orthopedics,Completed,62,982,857.97,0
+165,P0045,2025-07-05,Neurology,Completed,71,1045,975.64,0
+166,P0491,2025-06-04,Pediatrics,Completed,56,183,0,1
+167,P0083,2025-08-07,Cardiology,Completed,46,1028,0,1
+168,P0333,2025-11-08,Primary Care,Completed,53,683,563.89,0
+169,P0118,2025-11-02,Neurology,Completed,75,1155,785.12,0
+170,P0409,2025-04-21,Pediatrics,Completed,58,587,527.26,0
+171,P0486,2025-02-18,Orthopedics,Completed,13,642,446.7,0
+172,P0134,2025-02-16,Cardiology,Completed,12,317,241.49,0
+173,P0434,2025-10-28,Neurology,Completed,11,370,337.47,0
+174,P0673,2025-05-28,Neurology,Completed,66,332,236.99,0
+175,P0588,2025-04-25,Cardiology,Completed,33,1259,1106.39,0
+176,P0629,2025-08-08,Neurology,No-show,,0,0,0
+177,P0280,2025-12-12,Neurology,Completed,44,667,0,1
+178,P0146,2025-06-23,Orthopedics,Completed,8,413,318.11,0
+179,P0320,2025-02-16,Neurology,Completed,46,979,682.58,0
+180,P0051,2025-10-18,Neurology,Completed,15,227,198.93,0
+181,P0221,2025-05-20,Pediatrics,Completed,70,1114,862.52,0
+182,P0540,2025-02-28,Orthopedics,Completed,44,700,579.56,0
+183,P0210,2025-01-24,Primary Care,Completed,43,1347,0,1
+184,P0441,2025-04-19,Primary Care,Completed,27,712,464.45,0
+185,P0363,2025-03-08,Pediatrics,Completed,14,591,531.9,0
+186,P0590,2025-07-23,Cardiology,Completed,59,1061,964.06,0
+187,P0333,2025-10-21,Pediatrics,Completed,26,975,752.22,0
+188,P0091,2025-11-13,Pediatrics,Cancelled,,0,0,0
+189,P0318,2025-08-12,Cardiology,Completed,48,1326,893.19,0
+190,P0523,2025-04-24,Orthopedics,Completed,29,276,188.84,0
+191,P0203,2025-06-28,Orthopedics,Completed,27,422,292.84,0
+192,P0506,2025-11-05,Primary Care,Completed,64,274,241.63,0
+193,P0331,2025-10-16,Neurology,Completed,45,1276,1207.04,0
+194,P0606,2025-03-19,Pediatrics,Completed,12,1025,911.12,0
+195,P0294,2025-06-30,Neurology,Completed,14,1065,710.43,0
+196,P0043,2025-11-27,Cardiology,Completed,62,1158,954.31,0
+197,P0462,2025-10-20,Primary Care,Completed,18,1094,1025.42,0
+198,P0449,2025-06-25,Cardiology,Completed,61,473,0,1
+199,P0419,2025-09-26,Neurology,Completed,48,865,635.66,0
+200,P0097,2025-12-14,Neurology,Completed,54,805,0,1
+201,P0597,2025-05-26,Orthopedics,Completed,23,1354,1015.51,0
+202,P0402,2025-06-29,Orthopedics,No-show,,0,0,0
+203,P0337,2025-03-08,Neurology,Completed,21,293,223.56,0
+204,P0317,2025-12-10,Neurology,Completed,28,987,646.95,0
+205,P0232,2025-04-20,Orthopedics,No-show,,0,0,0
+206,P0540,2025-03-12,Primary Care,Completed,9,327,265.5,0
+207,P0612,2025-12-05,Orthopedics,Cancelled,,0,0,0
+208,P0449,2025-07-12,Primary Care,Completed,10,1399,978.83,0
+209,P0460,2025-07-30,Orthopedics,Completed,34,606,504.91,0
+210,P0695,2025-10-01,Primary Care,Completed,61,1080,764.86,0
+211,P0205,2025-08-25,Orthopedics,Completed,22,1149,1079.92,0
+212,P0529,2025-05-09,Cardiology,Completed,20,880,599.08,0
+213,P0448,2025-05-26,Cardiology,Completed,16,678,545.12,0
+214,P0425,2025-04-24,Pediatrics,Cancelled,,0,0,0
+215,P0230,2025-01-28,Pediatrics,Completed,8,602,406.04,0
+216,P0150,2025-06-13,Cardiology,Cancelled,,0,0,0
+217,P0481,2025-03-12,Cardiology,Completed,62,1087,751.81,0
+218,P0221,2025-11-12,Cardiology,No-show,,0,0,0
+219,P0434,2025-03-18,Neurology,No-show,,0,0,0
+220,P0430,2025-02-26,Orthopedics,Completed,63,369,0,1
+221,P0549,2025-02-02,Cardiology,Cancelled,,0,0,0
+222,P0362,2025-01-09,Neurology,Completed,35,414,269.29,0
+223,P0539,2025-10-20,Pediatrics,Completed,74,295,223.66,0
+224,P0397,2025-09-17,Neurology,Completed,52,919,609.35,0
+225,P0644,2025-05-10,Cardiology,Completed,18,258,224.43,0
+226,P0180,2025-10-25,Orthopedics,Completed,64,841,751.9,0
+227,P0469,2025-12-23,Pediatrics,Completed,9,396,0,1
+228,P0318,2025-05-31,Primary Care,Completed,70,528,393.19,0
+229,P0366,2025-07-23,Neurology,Completed,11,194,137.22,0
+230,P0451,2025-12-02,Orthopedics,Completed,54,873,672.22,0
+231,P0274,2025-06-23,Primary Care,Completed,15,1138,1011.9,0
+232,P0082,2025-08-06,Cardiology,Completed,46,489,364.97,0
+233,P0455,2025-12-05,Orthopedics,Completed,49,1354,947.79,0
+234,P0655,2025-08-17,Cardiology,Completed,12,842,657.17,0
+235,P0623,2025-02-08,Pediatrics,Completed,61,447,309.7,0
+236,P0034,2025-01-18,Primary Care,Completed,24,870,813.31,0
+237,P0079,2025-12-14,Pediatrics,No-show,,0,0,0
+238,P0117,2025-10-21,Primary Care,Completed,8,935,685.92,0
+239,P0267,2025-04-06,Pediatrics,Completed,62,1270,0,1
+240,P0076,2025-04-20,Neurology,Completed,62,1125,777.06,0
+241,P0328,2025-03-30,Pediatrics,No-show,,0,0,0
+242,P0162,2025-12-08,Orthopedics,Completed,27,1246,1143.08,0
+243,P0506,2025-07-05,Neurology,Completed,8,531,382.86,0
+244,P0627,2025-07-04,Neurology,Completed,16,1077,878.29,0
+245,P0589,2025-02-03,Orthopedics,Completed,14,1100,968.82,0
+246,P0132,2025-03-06,Orthopedics,Completed,75,1041,838.22,0
+247,P0057,2025-11-24,Neurology,Completed,20,384,354.51,0
+248,P0355,2025-09-23,Primary Care,Completed,71,451,389.12,0
+249,P0630,2025-05-26,Cardiology,Completed,73,1248,1045.21,0
+250,P0675,2025-02-17,Neurology,Completed,48,1332,927.42,0
+251,P0047,2025-10-16,Cardiology,Cancelled,,0,0,0
+252,P0655,2025-11-25,Neurology,Completed,8,551,427.01,0
+253,P0416,2025-09-12,Neurology,Completed,43,738,657.86,0
+254,P0209,2025-08-21,Cardiology,Completed,48,443,352.31,0
+255,P0409,2025-11-07,Primary Care,Completed,21,773,702.06,0
+256,P0461,2025-07-09,Neurology,Completed,36,773,530.86,0
+257,P0164,2025-03-14,Cardiology,Completed,46,906,702.55,0
+258,P0511,2025-10-23,Orthopedics,Completed,44,446,358.77,0
+259,P0221,2025-09-12,Cardiology,Completed,50,925,869.51,0
+260,P0482,2025-01-25,Cardiology,Completed,41,1343,1136.55,0
+261,P0271,2025-10-02,Cardiology,Cancelled,,0,0,0
+262,P0576,2025-07-07,Pediatrics,Completed,29,940,0,1
+263,P0287,2025-07-05,Neurology,Completed,20,911,801.06,0
+264,P0148,2025-03-07,Cardiology,Completed,30,814,618.38,0
+265,P0141,2025-11-05,Neurology,Completed,47,202,0,1
+266,P0628,2025-08-31,Neurology,Completed,45,1361,941.72,0
+267,P0307,2025-03-25,Pediatrics,No-show,,0,0,0
+268,P0307,2025-10-31,Orthopedics,Completed,65,1163,1003.23,0
+269,P0645,2025-01-09,Orthopedics,Completed,8,344,283.84,0
+270,P0598,2025-11-02,Pediatrics,Completed,66,1304,1129.81,0
+271,P0698,2025-03-29,Neurology,Completed,36,1389,1061.28,0
+272,P0020,2025-01-17,Neurology,No-show,,0,0,0
+273,P0627,2025-08-14,Orthopedics,Completed,65,965,746.05,0
+274,P0539,2025-02-01,Primary Care,Completed,53,1268,1076.11,0
+275,P0698,2025-06-10,Primary Care,Completed,38,1211,915.86,0
+276,P0305,2025-11-09,Pediatrics,Completed,41,624,461.48,0
+277,P0281,2025-12-27,Primary Care,Completed,41,1121,845.95,0
+278,P0354,2025-03-04,Neurology,Completed,23,897,689.22,0
+279,P0263,2025-05-29,Cardiology,Completed,66,281,219.94,0
+280,P0576,2025-04-20,Primary Care,Cancelled,,0,0,0
+281,P0052,2025-12-23,Orthopedics,Completed,72,1380,996.06,0
+282,P0698,2025-04-26,Primary Care,Completed,22,966,764.8,0
+283,P0669,2025-01-03,Neurology,No-show,,0,0,0
+284,P0092,2025-09-01,Pediatrics,Completed,34,708,597.39,0
+285,P0181,2025-10-01,Cardiology,No-show,,0,0,0
+286,P0297,2025-01-19,Pediatrics,Completed,9,501,470.26,0
+287,P0466,2025-01-05,Orthopedics,Completed,74,339,254.42,0
+288,P0517,2025-09-26,Pediatrics,Cancelled,,0,0,0
+289,P0664,2025-08-28,Orthopedics,Completed,37,350,304.27,0
+290,P0180,2025-04-06,Cardiology,Completed,56,724,635.08,0
+291,P0144,2025-08-07,Neurology,Completed,66,940,663.11,0
+292,P0338,2025-06-15,Primary Care,Completed,43,905,792.89,0
+293,P0122,2025-10-26,Neurology,Completed,64,856,572.35,0
+294,P0319,2025-06-07,Primary Care,Completed,20,1149,1052.88,0
+295,P0157,2025-11-24,Orthopedics,Completed,63,572,394.72,0
+296,P0681,2025-11-07,Orthopedics,Completed,32,1244,1091.24,0
+297,P0458,2025-05-07,Neurology,Cancelled,,0,0,0
+298,P0561,2025-09-28,Orthopedics,Completed,69,1275,0,1
+299,P0120,2025-04-14,Neurology,Completed,31,456,367.58,0
+300,P0136,2025-10-26,Pediatrics,Completed,70,1165,776.69,0
+301,P0023,2025-08-01,Pediatrics,Completed,55,1264,1127.58,0
+302,P0434,2025-05-11,Cardiology,Completed,49,1304,0,1
+303,P0484,2025-12-25,Cardiology,Completed,9,243,162.98,0
+304,P0662,2025-05-27,Pediatrics,Completed,58,397,374.57,0
+305,P0678,2025-07-11,Pediatrics,Completed,74,893,763.35,0
+306,P0229,2025-03-10,Orthopedics,Completed,5,1220,839.61,0
+307,P0236,2025-01-12,Orthopedics,Completed,36,1235,943.27,0
+308,P0116,2025-08-24,Orthopedics,Completed,9,506,438.96,0
+309,P0609,2025-12-05,Pediatrics,Completed,9,152,101.87,0
+310,P0450,2025-08-17,Neurology,Completed,34,219,145.26,0
+311,P0240,2025-10-04,Primary Care,Completed,45,235,222.79,0
+312,P0677,2025-10-23,Neurology,Completed,71,776,708.39,0
+313,P0180,2025-04-24,Pediatrics,Completed,59,244,201.91,0
+314,P0538,2025-10-12,Pediatrics,Completed,45,825,702.41,0
+315,P0485,2025-12-23,Pediatrics,Completed,35,734,643.22,0
+316,P0475,2025-04-26,Orthopedics,Cancelled,,0,0,0
+317,P0249,2025-01-30,Neurology,Completed,37,973,671.59,0
+318,P0196,2025-04-15,Orthopedics,Completed,11,1041,705.53,0
+319,P0075,2025-05-18,Pediatrics,Completed,29,1354,0,1
+320,P0016,2025-10-28,Neurology,Completed,32,547,410.19,0
+321,P0210,2025-04-08,Cardiology,Completed,55,1100,944.56,0
+322,P0368,2025-05-03,Neurology,Completed,44,699,566.26,0
+323,P0481,2025-05-14,Orthopedics,Completed,45,1138,1013.78,0
+324,P0150,2025-04-15,Orthopedics,Completed,7,213,152.59,0
+325,P0428,2025-05-14,Neurology,No-show,,0,0,0
+326,P0512,2025-06-01,Primary Care,Completed,75,591,531.91,0
+327,P0503,2025-12-02,Orthopedics,Completed,63,1120,943.61,0
+328,P0556,2025-03-28,Orthopedics,Completed,12,1239,1146.16,0
+329,P0685,2025-09-26,Cardiology,Cancelled,,0,0,0
+330,P0155,2025-01-25,Cardiology,Completed,6,593,0,1
+331,P0632,2025-04-22,Neurology,Completed,66,243,206.56,0
+332,P0543,2025-12-04,Pediatrics,Completed,40,1209,790.15,0
+333,P0110,2025-10-02,Orthopedics,Completed,17,1001,923.85,0
+334,P0274,2025-09-26,Primary Care,Completed,55,1389,1242.55,0
+335,P0250,2025-02-10,Orthopedics,No-show,,0,0,0
+336,P0033,2025-12-23,Primary Care,Completed,16,285,258.63,0
+337,P0010,2025-07-27,Pediatrics,Completed,26,1094,0,1
+338,P0340,2025-02-12,Pediatrics,Cancelled,,0,0,0
+339,P0236,2025-10-17,Cardiology,Cancelled,,0,0,0
+340,P0288,2025-04-19,Neurology,Completed,74,215,183.9,0
+341,P0213,2025-10-16,Cardiology,Completed,23,764,0,1
+342,P0578,2025-12-31,Pediatrics,No-show,,0,0,0
+343,P0554,2025-05-04,Neurology,Cancelled,,0,0,0
+344,P0081,2025-06-19,Pediatrics,Completed,69,406,347.86,0
+345,P0629,2025-06-27,Cardiology,Completed,55,595,447.55,0
+346,P0385,2025-06-17,Cardiology,Completed,60,1042,788.53,0
+347,P0253,2025-04-06,Neurology,Completed,14,295,217.89,0
+348,P0110,2025-02-12,Orthopedics,Completed,16,435,324.08,0
+349,P0090,2025-01-03,Orthopedics,Completed,28,672,0,1
+350,P0363,2025-08-09,Pediatrics,Completed,75,1169,769.06,0
+351,P0424,2025-02-17,Neurology,Completed,54,784,512.5,0
+352,P0586,2025-02-13,Neurology,No-show,,0,0,0
+353,P0505,2025-09-24,Primary Care,Completed,23,467,345.74,0
+354,P0370,2025-02-02,Primary Care,Completed,37,982,868.87,0
+355,P0007,2025-05-07,Pediatrics,Completed,55,520,359.14,0
+356,P0667,2025-06-20,Neurology,Completed,22,794,618.67,0
+357,P0408,2025-06-03,Orthopedics,Completed,45,531,373.45,0
+358,P0334,2025-05-30,Pediatrics,No-show,,0,0,0
+359,P0205,2025-07-12,Orthopedics,Completed,74,924,858.97,0
+360,P0299,2025-04-03,Neurology,Completed,13,1065,759.23,0
+361,P0434,2025-07-29,Pediatrics,Completed,53,740,627.22,0
+362,P0411,2025-02-07,Pediatrics,No-show,,0,0,0
+363,P0429,2025-10-01,Neurology,No-show,,0,0,0
+364,P0609,2025-10-06,Cardiology,Completed,15,856,765,0
+365,P0577,2025-02-25,Primary Care,Completed,56,847,706.23,0
+366,P0532,2025-06-19,Pediatrics,Completed,33,321,257.83,0
+367,P0026,2025-08-17,Orthopedics,Completed,66,1325,921.17,0
+368,P0146,2025-02-23,Orthopedics,Completed,49,295,0,1
+369,P0100,2025-06-09,Orthopedics,Completed,61,543,409.69,0
+370,P0118,2025-12-23,Pediatrics,Completed,7,734,0,1
+371,P0529,2025-06-25,Cardiology,Completed,27,456,397.7,0
+372,P0415,2025-10-10,Primary Care,Completed,28,993,714.52,0
+373,P0440,2025-04-06,Pediatrics,Completed,54,1377,1080.77,0
+374,P0550,2025-01-03,Primary Care,Completed,28,248,220.68,0
+375,P0541,2025-07-07,Orthopedics,Completed,45,353,320.8,0
+376,P0361,2025-11-02,Pediatrics,Completed,63,1322,0,1
+377,P0689,2025-11-13,Primary Care,Completed,22,729,602.92,0
+378,P0524,2025-06-10,Cardiology,Completed,54,359,308.03,0
+379,P0551,2025-08-03,Neurology,Completed,27,905,720.38,0
+380,P0635,2025-10-12,Primary Care,Completed,11,407,367.36,0
+381,P0518,2025-07-03,Cardiology,Completed,68,519,487.42,0
+382,P0032,2025-07-29,Pediatrics,Completed,33,1029,694.37,0
+383,P0580,2025-05-30,Cardiology,Completed,68,1221,1079.64,0
+384,P0376,2025-10-09,Neurology,Completed,74,353,286.96,0
+385,P0670,2025-01-22,Pediatrics,Completed,36,990,0,1
+386,P0121,2025-06-02,Cardiology,Completed,35,833,563.19,0
+387,P0143,2025-04-18,Neurology,Completed,31,1369,958.02,0
+388,P0332,2025-04-16,Cardiology,Completed,42,1210,982.07,0
+389,P0098,2025-05-29,Neurology,Completed,22,1173,1001.5,0
+390,P0130,2025-07-30,Cardiology,No-show,,0,0,0
+391,P0693,2025-12-26,Primary Care,Completed,55,779,684.31,0
+392,P0078,2025-09-08,Primary Care,Completed,16,670,510.91,0
+393,P0596,2025-07-26,Neurology,Completed,5,875,696.86,0
+394,P0408,2025-02-17,Pediatrics,Completed,32,853,758.06,0
+395,P0592,2025-08-08,Primary Care,Completed,21,781,586.79,0
+396,P0642,2025-10-17,Pediatrics,Completed,63,219,0,1
+397,P0468,2025-01-09,Cardiology,No-show,,0,0,0
+398,P0281,2025-01-01,Pediatrics,Completed,16,390,288.82,0
+399,P0054,2025-12-02,Orthopedics,Completed,55,881,744.16,0
+400,P0098,2025-11-17,Orthopedics,Completed,5,599,405.74,0
+401,P0010,2025-04-20,Pediatrics,Completed,6,1335,1140.08,0
+402,P0235,2025-12-23,Orthopedics,Completed,54,984,780.62,0
+403,P0137,2025-02-15,Cardiology,Completed,23,872,602.67,0
+404,P0219,2025-02-05,Neurology,Completed,24,1369,1070.6,0
+405,P0103,2025-07-30,Neurology,Completed,22,564,0,1
+406,P0144,2025-03-05,Neurology,Completed,36,839,624.51,0
+407,P0028,2025-05-22,Cardiology,Completed,43,1350,1123.58,0
+408,P0056,2025-04-16,Neurology,Completed,35,506,373.76,0
+409,P0013,2025-09-11,Pediatrics,Completed,51,1143,767.3,0
+410,P0177,2025-06-12,Primary Care,Completed,65,1284,1045.06,0
+411,P0062,2025-02-07,Cardiology,Completed,55,148,97.97,0
+412,P0412,2025-09-17,Orthopedics,Completed,15,1146,890.53,0
+413,P0524,2025-11-24,Neurology,Completed,31,432,320.96,0
+414,P0698,2025-03-21,Neurology,Completed,13,1321,1189.37,0
+415,P0089,2025-06-08,Pediatrics,Completed,60,608,0,1
+416,P0180,2025-03-01,Pediatrics,Completed,20,232,202.42,0
+417,P0530,2025-01-07,Primary Care,Completed,38,455,343.08,0
+418,P0031,2025-03-27,Orthopedics,Completed,47,670,459.23,0
+419,P0079,2025-08-08,Orthopedics,Completed,68,658,541.53,0
+420,P0162,2025-08-22,Neurology,Completed,37,1143,800.17,0
+421,P0046,2025-02-22,Neurology,Completed,6,356,285.74,0
+422,P0037,2025-05-06,Cardiology,Completed,75,904,636.13,0
+423,P0278,2025-12-02,Pediatrics,Completed,14,628,543.9,0
+424,P0048,2025-10-20,Orthopedics,Completed,56,227,202.33,0
+425,P0319,2025-02-05,Pediatrics,Cancelled,,0,0,0
+426,P0312,2025-06-17,Cardiology,Completed,36,136,100.3,0
+427,P0560,2025-08-26,Orthopedics,Completed,36,1130,997.53,0
+428,P0555,2025-03-19,Cardiology,No-show,,0,0,0
+429,P0674,2025-06-27,Cardiology,No-show,,0,0,0
+430,P0062,2025-07-12,Orthopedics,Completed,23,1205,935.01,0
+431,P0382,2025-12-31,Orthopedics,Completed,63,594,478.72,0
+432,P0607,2025-02-13,Neurology,Completed,12,393,301.94,0
+433,P0403,2025-08-11,Primary Care,Completed,46,654,606.79,0
+434,P0599,2025-06-12,Pediatrics,Completed,18,272,187.91,0
+435,P0367,2025-03-21,Cardiology,Completed,31,1074,737,0
+436,P0312,2025-08-20,Orthopedics,Completed,10,365,0,1
+437,P0051,2025-04-21,Orthopedics,Completed,43,628,482.85,0
+438,P0564,2025-05-14,Primary Care,Completed,36,948,774.31,0
+439,P0228,2025-02-18,Pediatrics,Completed,21,406,271.41,0
+440,P0077,2025-04-12,Pediatrics,Completed,7,292,212.47,0
+441,P0132,2025-02-03,Primary Care,No-show,,0,0,0
+442,P0588,2025-02-17,Orthopedics,Completed,60,1064,0,1
+443,P0192,2025-07-22,Pediatrics,Completed,40,993,709.41,0
+444,P0635,2025-05-24,Pediatrics,Cancelled,,0,0,0
+445,P0063,2025-11-12,Primary Care,Completed,16,1141,930.15,0
+446,P0256,2025-05-24,Pediatrics,Completed,74,528,469.48,0
+447,P0353,2025-01-10,Pediatrics,Completed,69,855,756.19,0
+448,P0288,2025-06-14,Pediatrics,Completed,12,173,123.82,0
+449,P0103,2025-08-30,Neurology,Completed,36,1316,1239.93,0
+450,P0590,2025-12-03,Primary Care,Completed,54,234,218.64,0
+451,P0368,2025-07-01,Primary Care,Completed,8,1333,1161.62,0
+452,P0577,2025-12-27,Orthopedics,No-show,,0,0,0
+453,P0239,2025-04-07,Pediatrics,Completed,33,479,324.32,0
+454,P0134,2025-01-11,Neurology,Completed,48,799,567.64,0
+455,P0114,2025-04-01,Orthopedics,Completed,72,422,390.42,0
+456,P0331,2025-07-06,Cardiology,Completed,22,930,698.4,0
+457,P0576,2025-03-22,Pediatrics,Completed,50,1117,784.43,0
+458,P0131,2025-04-25,Neurology,Completed,27,894,765.76,0
+459,P0617,2025-01-01,Neurology,Completed,45,1282,0,1
+460,P0080,2025-11-10,Primary Care,Completed,35,333,230.5,0
+461,P0344,2025-06-27,Orthopedics,Completed,62,301,256.15,0
+462,P0002,2025-01-06,Orthopedics,Completed,11,258,228.62,0
+463,P0388,2025-07-17,Pediatrics,Completed,49,460,367.05,0
+464,P0231,2025-10-07,Pediatrics,Completed,25,1101,906.58,0
+465,P0108,2025-08-20,Cardiology,Completed,14,188,140.18,0
+466,P0077,2025-06-25,Primary Care,Cancelled,,0,0,0
+467,P0442,2025-10-08,Cardiology,Completed,26,1376,1185.22,0
+468,P0420,2025-11-07,Pediatrics,Completed,75,327,308.14,0
+469,P0586,2025-10-04,Orthopedics,Completed,75,729,484.71,0
+470,P0678,2025-09-09,Primary Care,Completed,66,127,93.77,0
+471,P0485,2025-04-13,Cardiology,Completed,19,469,442.32,0
+472,P0558,2025-06-07,Pediatrics,Completed,54,662,0,1
+473,P0457,2025-04-05,Orthopedics,Cancelled,,0,0,0
+474,P0064,2025-01-23,Orthopedics,Completed,24,659,481.44,0
+475,P0604,2025-12-23,Cardiology,Completed,34,824,637.94,0
+476,P0429,2025-10-11,Cardiology,Cancelled,,0,0,0
+477,P0036,2025-10-02,Pediatrics,Completed,69,602,405.56,0
+478,P0460,2025-10-20,Neurology,Completed,27,1390,1299.34,0
+479,P0081,2025-03-27,Primary Care,Completed,60,378,0,1
+480,P0069,2025-04-14,Primary Care,Cancelled,,0,0,0
+481,P0470,2025-02-14,Pediatrics,Completed,6,1250,916.08,0
+482,P0154,2025-12-25,Neurology,Completed,23,979,0,1
+483,P0104,2025-10-18,Neurology,Completed,41,325,266.11,0
+484,P0671,2025-10-02,Orthopedics,Cancelled,,0,0,0
+485,P0634,2025-09-06,Neurology,Completed,56,196,151.09,0
+486,P0244,2025-01-20,Pediatrics,Cancelled,,0,0,0
+487,P0021,2025-01-26,Pediatrics,No-show,,0,0,0
+488,P0234,2025-06-22,Orthopedics,Completed,22,1126,963.24,0
+489,P0662,2025-06-03,Pediatrics,Completed,16,777,602.2,0
+490,P0383,2025-04-07,Pediatrics,Completed,12,953,836.59,0
+491,P0537,2025-09-21,Primary Care,Completed,8,1157,1022.97,0
+492,P0060,2025-03-30,Primary Care,Cancelled,,0,0,0
+493,P0476,2025-05-08,Cardiology,Completed,69,858,628.22,0
+494,P0182,2025-07-23,Cardiology,Completed,65,615,509.35,0
+495,P0093,2025-10-28,Neurology,Completed,41,454,330.33,0
+496,P0227,2025-01-15,Pediatrics,Completed,33,1291,922.16,0
+497,P0699,2025-12-13,Primary Care,Completed,6,958,871.19,0
+498,P0623,2025-08-31,Primary Care,Completed,44,1351,968.84,0
+499,P0224,2025-12-31,Orthopedics,Completed,64,891,701.84,0
+500,P0105,2025-06-04,Neurology,Cancelled,,0,0,0
+501,P0384,2025-01-04,Neurology,No-show,,0,0,0
+502,P0345,2025-10-15,Neurology,Completed,40,731,580.8,0
+503,P0668,2025-11-24,Orthopedics,Cancelled,,0,0,0
+504,P0615,2025-06-02,Primary Care,Completed,56,612,545.68,0
+505,P0266,2025-12-05,Orthopedics,Completed,58,172,163.27,0
+506,P0195,2025-07-27,Pediatrics,Completed,48,1314,1079.6,0
+507,P0520,2025-04-24,Neurology,Completed,43,1094,931.61,0
+508,P0573,2025-03-29,Neurology,Completed,28,319,278.26,0
+509,P0315,2025-12-15,Orthopedics,Completed,58,575,502.13,0
+510,P0055,2025-06-19,Orthopedics,Completed,14,722,494.81,0
+511,P0155,2025-08-30,Primary Care,Completed,22,901,697.31,0
+512,P0147,2025-04-13,Orthopedics,Completed,45,1286,1216.55,0
+513,P0463,2025-04-03,Cardiology,Completed,40,482,321.69,0
+514,P0091,2025-04-18,Primary Care,Completed,21,444,390.31,0
+515,P0005,2025-11-11,Pediatrics,Completed,9,946,750.39,0
+516,P0544,2025-10-01,Primary Care,Completed,29,148,129.8,0
+517,P0320,2025-01-10,Cardiology,Completed,21,629,574.34,0
+518,P0306,2025-02-22,Pediatrics,Completed,42,746,669.28,0
+519,P0138,2025-08-22,Neurology,Completed,48,811,694.24,0
+520,P0414,2025-09-08,Orthopedics,Completed,7,457,422.94,0
+521,P0517,2025-04-27,Primary Care,Completed,26,388,254.75,0
+522,P0548,2025-03-05,Orthopedics,Completed,11,196,165.05,0
+523,P0119,2025-11-01,Cardiology,Completed,58,160,0,1
+524,P0646,2025-08-16,Pediatrics,Completed,6,637,443.31,0
+525,P0141,2025-06-04,Pediatrics,Completed,58,1185,985.55,0
+526,P0510,2025-02-23,Neurology,Completed,30,361,319.64,0
+527,P0420,2025-11-08,Primary Care,Completed,42,1191,902.04,0
+528,P0241,2025-03-24,Cardiology,Completed,5,545,432.84,0
+529,P0686,2025-01-07,Cardiology,No-show,,0,0,0
+530,P0077,2025-09-10,Primary Care,No-show,,0,0,0
+531,P0476,2025-02-21,Orthopedics,Completed,11,1055,779.44,0
+532,P0369,2025-02-21,Primary Care,Cancelled,,0,0,0
+533,P0047,2025-12-13,Orthopedics,Completed,6,357,0,1
+534,P0096,2025-03-12,Primary Care,Completed,52,1016,742.18,0
+535,P0395,2025-06-25,Primary Care,Completed,66,939,686.93,0
+536,P0107,2025-08-04,Primary Care,Completed,58,240,216.79,0
+537,P0368,2025-10-30,Pediatrics,Completed,8,1017,776.91,0
+538,P0422,2025-12-17,Primary Care,Completed,61,1119,0,1
+539,P0695,2025-01-24,Cardiology,Completed,72,763,0,1
+540,P0634,2025-10-23,Neurology,Completed,17,812,695.46,0
+541,P0628,2025-08-10,Primary Care,Completed,11,908,815.32,0
+542,P0077,2025-01-06,Primary Care,Completed,67,1081,984.6,0
+543,P0229,2025-06-14,Primary Care,Completed,75,689,0,1
+544,P0455,2025-11-26,Pediatrics,Completed,62,601,0,1
+545,P0019,2025-02-15,Pediatrics,Completed,18,363,317.11,0
+546,P0094,2025-07-26,Pediatrics,Completed,43,1244,0,1
+547,P0056,2025-09-18,Neurology,Completed,33,1054,799.99,0
+548,P0373,2025-08-21,Orthopedics,Completed,62,1389,1201.48,0
+549,P0364,2025-02-28,Cardiology,Completed,42,574,0,1
+550,P0169,2025-10-08,Neurology,Completed,68,337,0,1
+551,P0403,2025-03-13,Pediatrics,Completed,32,1371,940.81,0
+552,P0649,2025-08-23,Primary Care,Completed,20,340,225.74,0
+553,P0544,2025-08-19,Pediatrics,Completed,11,1152,921.2,0
+554,P0521,2025-10-11,Pediatrics,Cancelled,,0,0,0
+555,P0674,2025-04-01,Neurology,Completed,46,382,0,1
+556,P0281,2025-09-16,Pediatrics,Completed,55,1367,1201.2,0
+557,P0525,2025-06-25,Orthopedics,Completed,43,393,326.49,0
+558,P0567,2025-12-26,Neurology,Cancelled,,0,0,0
+559,P0689,2025-11-20,Primary Care,Completed,21,1398,1196.66,0
+560,P0576,2025-12-30,Primary Care,Completed,66,780,685.02,0
+561,P0691,2025-10-26,Neurology,No-show,,0,0,0
+562,P0014,2025-10-01,Orthopedics,Cancelled,,0,0,0
+563,P0058,2025-09-25,Cardiology,Completed,30,417,0,1
+564,P0150,2025-05-17,Primary Care,No-show,,0,0,0
+565,P0464,2025-02-01,Orthopedics,Completed,18,1228,0,1
+566,P0575,2025-11-12,Neurology,Cancelled,,0,0,0
+567,P0391,2025-07-19,Primary Care,Completed,54,709,470.84,0
+568,P0258,2025-08-02,Orthopedics,No-show,,0,0,0
+569,P0454,2025-04-14,Neurology,Cancelled,,0,0,0
+570,P0199,2025-04-26,Orthopedics,Completed,42,1239,878.38,0
+571,P0178,2025-08-18,Primary Care,No-show,,0,0,0
+572,P0165,2025-09-21,Cardiology,Completed,37,997,727.08,0
+573,P0331,2025-01-03,Orthopedics,Completed,11,437,0,1
+574,P0587,2025-11-17,Neurology,Cancelled,,0,0,0
+575,P0534,2025-10-09,Orthopedics,Completed,13,770,721.56,0
+576,P0219,2025-09-16,Primary Care,Completed,47,1219,920.13,0
+577,P0665,2025-06-19,Orthopedics,Completed,6,1386,1315.3,0
+578,P0041,2025-02-28,Orthopedics,Completed,46,1376,995.05,0
+579,P0530,2025-07-15,Cardiology,Completed,52,1226,805.99,0
+580,P0329,2025-09-21,Neurology,Completed,70,209,176.7,0
+581,P0216,2025-02-12,Cardiology,Completed,32,1221,1023.3,0
+582,P0446,2025-12-17,Pediatrics,Cancelled,,0,0,0
+583,P0340,2025-11-28,Cardiology,Completed,9,434,0,1
+584,P0234,2025-02-14,Cardiology,Completed,38,635,522.28,0
+585,P0690,2025-07-28,Pediatrics,Completed,20,948,621,0
+586,P0600,2025-10-01,Cardiology,Completed,10,1386,0,1
+587,P0309,2025-12-25,Cardiology,Completed,16,1149,0,1
+588,P0140,2025-05-25,Pediatrics,Completed,55,183,148.24,0
+589,P0694,2025-10-07,Orthopedics,No-show,,0,0,0
+590,P0569,2025-11-28,Orthopedics,No-show,,0,0,0
+591,P0088,2025-03-14,Cardiology,Completed,44,1292,1048,0
+592,P0632,2025-04-18,Orthopedics,Completed,37,1169,824.38,0
+593,P0563,2025-04-10,Cardiology,Completed,64,1281,1159.84,0
+594,P0595,2025-11-27,Neurology,Completed,67,257,182.27,0
+595,P0635,2025-06-19,Orthopedics,Completed,13,600,0,1
+596,P0599,2025-04-10,Orthopedics,Completed,24,792,587.43,0
+597,P0321,2025-10-17,Neurology,Completed,36,767,537.35,0
+598,P0492,2025-04-24,Pediatrics,Completed,64,856,744.63,0
+599,P0622,2025-08-17,Orthopedics,Completed,15,1117,784.95,0
+600,P0642,2025-05-24,Primary Care,Cancelled,,0,0,0
+601,P0647,2025-02-09,Cardiology,Cancelled,,0,0,0
+602,P0267,2025-01-16,Neurology,Completed,74,1328,877.8,0
+603,P0604,2025-10-04,Pediatrics,Completed,42,424,304,0
+604,P0679,2025-03-10,Pediatrics,Completed,35,305,244.2,0
+605,P0580,2025-11-11,Primary Care,Completed,23,407,286.42,0
+606,P0240,2025-09-05,Orthopedics,Completed,10,1118,815.37,0
+607,P0048,2025-12-09,Primary Care,Completed,10,859,794.89,0
+608,P0270,2025-11-29,Orthopedics,Completed,74,1187,868.94,0
+609,P0080,2025-10-19,Primary Care,Completed,71,895,757.17,0
+610,P0416,2025-05-09,Pediatrics,No-show,,0,0,0
+611,P0143,2025-06-30,Orthopedics,Completed,61,1107,721.74,0
+612,P0371,2025-03-26,Primary Care,Completed,20,695,490.72,0
+613,P0491,2025-12-05,Primary Care,Completed,66,796,632.39,0
+614,P0045,2025-04-18,Neurology,Completed,21,961,0,1
+615,P0587,2025-10-21,Neurology,Completed,23,1169,0,1
+616,P0578,2025-01-29,Primary Care,Completed,7,488,376.56,0
+617,P0622,2025-12-05,Orthopedics,No-show,,0,0,0
+618,P0187,2025-08-30,Pediatrics,Completed,70,961,853.74,0
+619,P0071,2025-05-16,Primary Care,Completed,34,821,680.58,0
+620,P0517,2025-07-13,Pediatrics,Completed,58,153,138.91,0
+621,P0545,2025-03-18,Neurology,Completed,69,1094,907.96,0
+622,P0002,2025-03-02,Cardiology,Completed,60,386,313.35,0
+623,P0494,2025-09-25,Pediatrics,Completed,53,208,161.97,0
+624,P0138,2025-06-29,Neurology,Completed,37,1299,0,1
+625,P0613,2025-09-02,Primary Care,No-show,,0,0,0
+626,P0592,2025-10-06,Pediatrics,Completed,71,131,116.17,0
+627,P0371,2025-03-02,Neurology,Completed,18,540,402.18,0
+628,P0579,2025-03-21,Pediatrics,Completed,51,639,518.12,0
+629,P0209,2025-11-10,Orthopedics,No-show,,0,0,0
+630,P0496,2025-07-31,Neurology,Completed,37,1108,906.04,0
+631,P0676,2025-06-07,Neurology,Completed,20,935,847.58,0
+632,P0521,2025-04-28,Pediatrics,Completed,56,451,0,1
+633,P0006,2025-06-23,Neurology,Completed,16,226,212.3,0
+634,P0066,2025-03-16,Pediatrics,No-show,,0,0,0
+635,P0394,2025-05-15,Primary Care,Completed,56,1367,0,1
+636,P0180,2025-11-11,Neurology,Completed,68,1343,0,1
+637,P0614,2025-08-13,Cardiology,Completed,70,1181,779.56,0
+638,P0162,2025-09-22,Primary Care,Completed,16,193,163.38,0
+639,P0016,2025-05-22,Pediatrics,Completed,13,929,659.68,0
+640,P0284,2025-02-16,Neurology,Completed,33,1265,954.35,0
+641,P0417,2025-11-07,Primary Care,Completed,69,947,689.73,0
+642,P0526,2025-02-24,Neurology,Completed,37,722,494.64,0
+643,P0250,2025-10-03,Neurology,Completed,48,1026,840.24,0
+644,P0494,2025-08-23,Pediatrics,Cancelled,,0,0,0
+645,P0324,2025-03-01,Orthopedics,Completed,57,571,410.54,0
+646,P0690,2025-06-30,Neurology,Completed,48,659,446.74,0
+647,P0363,2025-02-08,Neurology,No-show,,0,0,0
+648,P0248,2025-04-22,Neurology,Completed,38,509,361.34,0
+649,P0110,2025-04-16,Primary Care,Completed,20,631,477.55,0
+650,P0381,2025-02-10,Pediatrics,Completed,45,1228,1110.61,0
+651,P0524,2025-09-10,Neurology,Cancelled,,0,0,0
+652,P0434,2025-05-24,Pediatrics,Completed,66,1301,1050.84,0
+653,P0469,2025-10-04,Cardiology,Completed,20,926,817.45,0
+654,P0216,2025-12-24,Neurology,Completed,53,137,0,1
+655,P0270,2025-10-25,Cardiology,Completed,35,1374,970.24,0
+656,P0189,2025-05-18,Pediatrics,No-show,,0,0,0
+657,P0462,2025-09-13,Pediatrics,Completed,28,882,679.3,0
+658,P0103,2025-10-20,Primary Care,No-show,,0,0,0
+659,P0154,2025-05-19,Primary Care,Completed,65,900,801.01,0
+660,P0530,2025-01-05,Primary Care,Completed,73,395,357.4,0
+661,P0102,2025-06-11,Pediatrics,Completed,25,1271,844.34,0
+662,P0343,2025-01-31,Primary Care,Completed,38,1095,743.39,0
+663,P0360,2025-07-04,Orthopedics,Completed,30,647,500.47,0
+664,P0364,2025-10-23,Neurology,Completed,46,1222,1080.36,0
+665,P0294,2025-12-11,Neurology,Completed,64,1035,791.07,0
+666,P0346,2025-11-20,Primary Care,Cancelled,,0,0,0
+667,P0352,2025-08-04,Neurology,Completed,34,266,0,1
+668,P0456,2025-06-10,Orthopedics,Completed,51,667,512.68,0
+669,P0189,2025-10-28,Neurology,No-show,,0,0,0
+670,P0082,2025-01-12,Primary Care,Completed,31,635,546.23,0
+671,P0056,2025-03-27,Pediatrics,Completed,8,250,197.99,0
+672,P0633,2025-07-23,Neurology,Completed,24,290,0,1
+673,P0130,2025-02-13,Pediatrics,Completed,21,626,490.13,0
+674,P0488,2025-09-27,Primary Care,Completed,64,850,635.43,0
+675,P0182,2025-10-04,Orthopedics,Completed,63,396,340.28,0
+676,P0553,2025-11-20,Neurology,Completed,34,1213,914.78,0
+677,P0001,2025-02-15,Pediatrics,Completed,71,964,714.39,0
+678,P0504,2025-03-11,Orthopedics,Completed,66,1215,0,1
+679,P0562,2025-06-03,Cardiology,Completed,52,719,639.21,0
+680,P0256,2025-04-07,Pediatrics,Cancelled,,0,0,0
+681,P0082,2025-03-25,Pediatrics,Cancelled,,0,0,0
+682,P0292,2025-08-05,Primary Care,Completed,73,1375,1176.16,0
+683,P0653,2025-05-18,Pediatrics,Completed,63,260,191.59,0
+684,P0156,2025-11-13,Pediatrics,Completed,11,1395,1040.94,0
+685,P0449,2025-10-01,Cardiology,Completed,6,329,226.19,0
+686,P0511,2025-04-30,Cardiology,Completed,52,1130,876.96,0
+687,P0402,2025-08-26,Cardiology,Completed,14,419,0,1
+688,P0125,2025-10-06,Pediatrics,Completed,36,632,567.84,0
+689,P0097,2025-07-17,Pediatrics,Completed,71,188,163.67,0
+690,P0044,2025-12-07,Primary Care,Completed,75,759,529.47,0
+691,P0683,2025-09-24,Cardiology,Completed,32,731,669.78,0
+692,P0283,2025-02-27,Primary Care,Completed,20,784,0,1
+693,P0611,2025-07-22,Primary Care,Completed,24,206,176.59,0
+694,P0634,2025-07-10,Cardiology,Completed,48,1143,0,1
+695,P0129,2025-11-17,Cardiology,Completed,67,435,386.04,0
+696,P0356,2025-04-30,Orthopedics,No-show,,0,0,0
+697,P0041,2025-08-13,Primary Care,Completed,67,893,616.54,0
+698,P0192,2025-12-28,Pediatrics,Completed,74,1231,870.23,0
+699,P0568,2025-06-28,Orthopedics,Completed,25,683,566.62,0
+700,P0465,2025-02-05,Neurology,Completed,5,725,589.05,0
+701,P0373,2025-11-23,Neurology,Completed,35,499,417.12,0
+702,P0700,2025-06-14,Cardiology,Completed,68,1223,864.61,0
+703,P0099,2025-10-10,Primary Care,Completed,71,780,582.35,0
+704,P0110,2025-12-04,Cardiology,Completed,67,385,253.86,0
+705,P0605,2025-04-09,Cardiology,Completed,37,915,739.09,0
+706,P0214,2025-01-26,Orthopedics,Completed,67,265,0,1
+707,P0426,2025-02-10,Pediatrics,Completed,52,244,213.02,0
+708,P0042,2025-12-29,Cardiology,Cancelled,,0,0,0
+709,P0237,2025-02-06,Orthopedics,Completed,73,562,381.67,0
+710,P0572,2025-07-17,Primary Care,Completed,58,629,587.64,0
+711,P0107,2025-02-24,Neurology,Completed,26,1059,824.03,0
+712,P0615,2025-04-03,Neurology,Completed,61,811,657.05,0
+713,P0649,2025-06-30,Orthopedics,Completed,60,784,606.58,0
+714,P0261,2025-06-15,Neurology,Completed,51,1237,1088.2,0
+715,P0036,2025-08-20,Pediatrics,No-show,,0,0,0
+716,P0308,2025-05-26,Neurology,Completed,33,396,293.26,0
+717,P0585,2025-04-20,Orthopedics,Completed,24,685,550.32,0
+718,P0597,2025-02-18,Cardiology,Completed,36,439,333.69,0
+719,P0223,2025-04-30,Orthopedics,Completed,14,308,252.78,0
+720,P0658,2025-06-16,Pediatrics,Completed,43,1300,882.19,0
+721,P0445,2025-01-20,Neurology,Completed,58,234,175.57,0
+722,P0648,2025-03-03,Primary Care,Completed,53,1353,1136.74,0
+723,P0515,2025-01-28,Orthopedics,Completed,33,773,537.14,0
+724,P0590,2025-03-20,Cardiology,Completed,69,924,809.29,0
+725,P0488,2025-02-16,Primary Care,Completed,11,927,696.04,0
+726,P0134,2025-10-08,Pediatrics,Completed,22,936,825.69,0
+727,P0631,2025-09-04,Neurology,Completed,72,929,658.5,0
+728,P0092,2025-05-07,Primary Care,Completed,19,1000,927.24,0
+729,P0672,2025-12-10,Pediatrics,Completed,8,833,627.55,0
+730,P0453,2025-06-06,Primary Care,No-show,,0,0,0
+731,P0088,2025-11-16,Primary Care,Completed,19,598,455.76,0
+732,P0295,2025-01-28,Primary Care,No-show,,0,0,0
+733,P0340,2025-01-08,Orthopedics,Completed,31,347,274.6,0
+734,P0638,2025-10-03,Primary Care,Completed,23,1191,970.24,0
+735,P0175,2025-12-22,Cardiology,Completed,12,1198,0,1
+736,P0009,2025-05-26,Primary Care,Completed,13,1385,1093.44,0
+737,P0665,2025-07-18,Orthopedics,Completed,54,857,561.96,0
+738,P0612,2025-04-29,Pediatrics,Completed,73,323,256.91,0
+739,P0041,2025-02-15,Primary Care,Completed,36,1057,912.97,0
+740,P0361,2025-09-29,Orthopedics,Completed,50,925,606.35,0
+741,P0264,2025-11-17,Orthopedics,Completed,54,1146,766.22,0
+742,P0350,2025-01-16,Neurology,No-show,,0,0,0
+743,P0641,2025-07-21,Primary Care,Completed,34,902,769.77,0
+744,P0338,2025-08-02,Primary Care,Completed,62,993,916.46,0
+745,P0208,2025-10-05,Primary Care,Completed,22,403,344.65,0
+746,P0149,2025-06-08,Neurology,No-show,,0,0,0
+747,P0571,2025-12-02,Neurology,No-show,,0,0,0
+748,P0424,2025-09-30,Cardiology,Completed,57,418,367.69,0
+749,P0135,2025-06-05,Pediatrics,Completed,28,680,480.34,0
+750,P0238,2025-01-14,Neurology,Completed,34,1360,978.21,0
+751,P0481,2025-12-18,Cardiology,Completed,52,1096,990.61,0
+752,P0419,2025-04-05,Pediatrics,Completed,6,401,287.87,0
+753,P0450,2025-05-19,Pediatrics,Completed,67,535,358.36,0
+754,P0438,2025-12-19,Orthopedics,Cancelled,,0,0,0
+755,P0586,2025-07-27,Cardiology,Completed,73,899,690.65,0
+756,P0252,2025-09-26,Cardiology,Completed,71,1044,953.52,0
+757,P0397,2025-10-03,Pediatrics,No-show,,0,0,0
+758,P0293,2025-09-22,Cardiology,Completed,64,1020,756.19,0
+759,P0475,2025-03-27,Pediatrics,Completed,62,231,212.77,0
+760,P0139,2025-02-16,Neurology,Completed,55,1318,1131.94,0
+761,P0207,2025-07-31,Orthopedics,Completed,63,486,446.63,0
+762,P0117,2025-02-16,Orthopedics,Completed,62,455,312.61,0
+763,P0627,2025-11-21,Orthopedics,Completed,25,906,853.96,0
+764,P0676,2025-07-13,Neurology,Completed,24,469,384.41,0
+765,P0457,2025-03-25,Primary Care,Completed,41,225,167.14,0
+766,P0260,2025-11-17,Primary Care,Completed,6,389,253.26,0
+767,P0006,2025-08-23,Pediatrics,Cancelled,,0,0,0
+768,P0453,2025-11-08,Pediatrics,Completed,15,1325,1041.61,0
+769,P0213,2025-11-04,Neurology,Completed,11,1240,1039.85,0
+770,P0034,2025-04-05,Primary Care,Completed,43,834,0,1
+771,P0292,2025-06-19,Cardiology,Completed,27,973,679.54,0
+772,P0307,2025-08-22,Neurology,Completed,46,193,0,1
+773,P0564,2025-07-08,Pediatrics,Cancelled,,0,0,0
+774,P0540,2025-02-03,Orthopedics,Completed,57,369,270.23,0
+775,P0586,2025-09-26,Primary Care,Completed,72,1373,0,1
+776,P0295,2025-02-14,Pediatrics,Completed,59,1358,1284.51,0
+777,P0133,2025-11-08,Orthopedics,Completed,68,1297,980.73,0
+778,P0298,2025-09-24,Pediatrics,Completed,29,488,351.27,0
+779,P0213,2025-01-01,Cardiology,Completed,58,1400,1219.74,0
+780,P0656,2025-07-31,Cardiology,Completed,30,1267,904.26,0
+781,P0332,2025-12-20,Orthopedics,Completed,5,258,206.92,0
+782,P0180,2025-02-28,Orthopedics,Completed,29,1285,846.47,0
+783,P0486,2025-06-19,Orthopedics,No-show,,0,0,0
+784,P0344,2025-01-19,Primary Care,Completed,64,1063,862.19,0
+785,P0695,2025-07-31,Cardiology,Cancelled,,0,0,0
+786,P0363,2025-06-11,Neurology,Completed,13,546,409.24,0
+787,P0385,2025-03-18,Orthopedics,Cancelled,,0,0,0
+788,P0399,2025-11-17,Neurology,Cancelled,,0,0,0
+789,P0033,2025-04-06,Neurology,Completed,39,751,559.01,0
+790,P0310,2025-07-31,Cardiology,Completed,32,606,544.7,0
+791,P0095,2025-09-26,Orthopedics,Completed,61,886,782.64,0
+792,P0496,2025-09-17,Cardiology,Completed,72,1144,860.33,0
+793,P0693,2025-06-08,Orthopedics,Completed,21,321,298.98,0
+794,P0319,2025-04-16,Cardiology,Completed,10,1189,0,1
+795,P0048,2025-12-18,Neurology,Cancelled,,0,0,0
+796,P0320,2025-02-22,Neurology,Completed,31,759,0,1
+797,P0688,2025-06-14,Primary Care,Completed,20,686,604.94,0
+798,P0638,2025-05-20,Primary Care,Completed,70,354,0,1
+799,P0291,2025-02-22,Primary Care,Completed,36,1245,862.12,0
+800,P0030,2025-03-29,Cardiology,Completed,65,813,540.82,0
+801,P0402,2025-12-12,Cardiology,Completed,27,230,0,1
+802,P0457,2025-12-27,Neurology,Cancelled,,0,0,0
+803,P0547,2025-11-12,Orthopedics,Completed,15,525,446.91,0
+804,P0318,2025-08-27,Neurology,Completed,64,1079,0,1
+805,P0632,2025-08-29,Primary Care,No-show,,0,0,0
+806,P0465,2025-05-13,Orthopedics,Completed,67,796,728.12,0
+807,P0290,2025-01-16,Cardiology,Completed,49,839,758.23,0
+808,P0110,2025-11-06,Neurology,Completed,46,330,285.21,0
+809,P0245,2025-10-12,Cardiology,Completed,36,1211,1001.69,0
+810,P0349,2025-10-08,Primary Care,No-show,,0,0,0
+811,P0242,2025-04-17,Neurology,Completed,27,1011,760.94,0
+812,P0611,2025-12-06,Cardiology,Completed,64,1295,886.16,0
+813,P0072,2025-06-16,Neurology,Completed,18,1031,965.8,0
+814,P0063,2025-12-17,Neurology,Completed,16,896,755.77,0
+815,P0652,2025-04-22,Primary Care,Cancelled,,0,0,0
+816,P0592,2025-01-01,Primary Care,Completed,62,1047,803.04,0
+817,P0696,2025-04-11,Primary Care,Completed,43,768,682.22,0
+818,P0627,2025-08-11,Orthopedics,No-show,,0,0,0
+819,P0064,2025-09-19,Pediatrics,Cancelled,,0,0,0
+820,P0574,2025-07-09,Neurology,No-show,,0,0,0
+821,P0241,2025-07-03,Cardiology,Cancelled,,0,0,0
+822,P0446,2025-08-10,Neurology,Completed,74,771,595.07,0
+823,P0369,2025-04-19,Primary Care,Completed,58,505,456.01,0
+824,P0138,2025-03-20,Orthopedics,No-show,,0,0,0
+825,P0448,2025-01-06,Cardiology,Completed,22,414,329.55,0
+826,P0619,2025-02-13,Primary Care,Completed,59,971,891.45,0
+827,P0364,2025-11-16,Primary Care,Completed,33,988,775.59,0
+828,P0514,2025-04-06,Pediatrics,Completed,39,1303,1132.66,0
+829,P0378,2025-07-30,Neurology,Completed,19,188,154.24,0
+830,P0540,2025-10-25,Pediatrics,No-show,,0,0,0
+831,P0484,2025-05-24,Pediatrics,Completed,14,1191,805.75,0
+832,P0548,2025-12-17,Neurology,Completed,6,759,699.1,0
+833,P0362,2025-08-29,Pediatrics,Completed,42,1080,809.41,0
+834,P0578,2025-05-29,Primary Care,Completed,38,1343,1165.85,0
+835,P0299,2025-02-01,Pediatrics,Completed,8,1293,0,1
+836,P0285,2025-05-27,Pediatrics,Completed,37,1155,0,1
+837,P0115,2025-03-09,Neurology,Completed,27,646,0,1
+838,P0242,2025-10-30,Primary Care,Completed,67,877,638.79,0
+839,P0087,2025-04-03,Neurology,Cancelled,,0,0,0
+840,P0508,2025-03-16,Neurology,No-show,,0,0,0
+841,P0592,2025-07-31,Pediatrics,Completed,49,1021,714.89,0
+842,P0476,2025-01-28,Orthopedics,Completed,56,357,0,1
+843,P0400,2025-09-01,Orthopedics,Completed,65,1210,1034.61,0
+844,P0460,2025-05-15,Primary Care,Completed,53,1010,0,1
+845,P0043,2025-12-14,Orthopedics,No-show,,0,0,0
+846,P0280,2025-02-19,Neurology,Completed,47,1004,849,0
+847,P0692,2025-05-19,Orthopedics,Completed,35,642,492.64,0
+848,P0185,2025-12-11,Neurology,Completed,45,1184,1014.79,0
+849,P0101,2025-10-08,Cardiology,Completed,72,259,0,1
+850,P0635,2025-02-23,Pediatrics,Completed,16,700,462.15,0
+851,P0123,2025-01-30,Neurology,Completed,16,564,474.56,0
+852,P0114,2025-11-06,Primary Care,Completed,28,1279,902.25,0
+853,P0284,2025-05-10,Orthopedics,Completed,59,275,254.87,0
+854,P0398,2025-12-21,Orthopedics,Completed,47,271,181.22,0
+855,P0452,2025-01-31,Orthopedics,No-show,,0,0,0
+856,P0403,2025-02-05,Pediatrics,No-show,,0,0,0
+857,P0659,2025-04-02,Pediatrics,Completed,18,1227,877.94,0
+858,P0257,2025-08-15,Orthopedics,Completed,62,269,0,1
+859,P0273,2025-01-10,Pediatrics,Completed,24,121,102.78,0
+860,P0528,2025-12-25,Orthopedics,No-show,,0,0,0
+861,P0072,2025-12-29,Pediatrics,Completed,74,947,837.41,0
+862,P0368,2025-04-26,Cardiology,Completed,47,1107,897.32,0
+863,P0349,2025-12-16,Orthopedics,Completed,15,305,276.33,0
+864,P0677,2025-08-24,Orthopedics,Completed,29,481,452.26,0
+865,P0368,2025-06-03,Pediatrics,Cancelled,,0,0,0
+866,P0195,2025-09-07,Cardiology,Cancelled,,0,0,0
+867,P0554,2025-03-13,Cardiology,Completed,44,1334,1022.68,0
+868,P0017,2025-09-13,Neurology,No-show,,0,0,0
+869,P0670,2025-01-19,Orthopedics,Completed,71,207,147.7,0
+870,P0145,2025-08-23,Neurology,Completed,67,1306,877.12,0
+871,P0665,2025-12-01,Cardiology,Completed,21,1386,0,1
+872,P0626,2025-01-08,Primary Care,Completed,26,749,508.71,0
+873,P0610,2025-10-30,Cardiology,Completed,33,337,0,1
+874,P0590,2025-02-02,Primary Care,Completed,74,943,889.02,0
+875,P0047,2025-03-12,Orthopedics,Cancelled,,0,0,0
+876,P0173,2025-10-31,Primary Care,Completed,52,367,321.96,0
+877,P0103,2025-10-11,Primary Care,Completed,53,1311,0,1
+878,P0008,2025-03-22,Cardiology,Cancelled,,0,0,0
+879,P0488,2025-04-02,Cardiology,Completed,21,1335,1034.45,0
+880,P0179,2025-04-16,Primary Care,Completed,9,1191,859.64,0
+881,P0309,2025-11-02,Primary Care,Completed,49,1373,1150.79,0
+882,P0543,2025-08-03,Cardiology,Completed,17,513,0,1
+883,P0520,2025-11-13,Orthopedics,Cancelled,,0,0,0
+884,P0153,2025-04-23,Pediatrics,Completed,65,546,386.63,0
+885,P0373,2025-09-12,Primary Care,Completed,41,208,0,1
+886,P0045,2025-04-18,Pediatrics,Completed,18,1383,1213.61,0
+887,P0241,2025-01-27,Neurology,Completed,61,179,122.58,0
+888,P0236,2025-10-31,Neurology,Completed,19,527,484.58,0
+889,P0226,2025-06-16,Primary Care,Completed,14,964,735.2,0
+890,P0466,2025-08-30,Neurology,Completed,27,1012,939.51,0
+891,P0208,2025-07-18,Orthopedics,Completed,47,517,487.36,0
+892,P0477,2025-03-07,Cardiology,Completed,63,242,165.37,0
+893,P0654,2025-08-03,Primary Care,Completed,26,570,473.72,0
+894,P0535,2025-10-23,Neurology,Cancelled,,0,0,0
+895,P0253,2025-09-08,Primary Care,Completed,36,1067,927.23,0
+896,P0006,2025-06-17,Pediatrics,Completed,58,1331,1230.01,0
+897,P0517,2025-01-23,Cardiology,No-show,,0,0,0
+898,P0101,2025-01-18,Pediatrics,Completed,62,1101,945.75,0
+899,P0224,2025-09-11,Primary Care,Completed,21,145,111.94,0
+900,P0686,2025-07-03,Orthopedics,Completed,44,305,0,1
+901,P0025,2025-03-24,Pediatrics,Cancelled,,0,0,0
+902,P0642,2025-08-21,Pediatrics,Completed,64,950,865.89,0
+903,P0341,2025-12-27,Cardiology,Cancelled,,0,0,0
+904,P0590,2025-09-29,Cardiology,Completed,31,672,560.28,0
+905,P0691,2025-12-17,Cardiology,Completed,51,807,537.82,0
+906,P0180,2025-01-27,Cardiology,Completed,13,1073,815.13,0
+907,P0490,2025-10-15,Primary Care,Completed,31,805,550.67,0
+908,P0056,2025-04-26,Orthopedics,Completed,13,667,518.18,0
+909,P0545,2025-07-10,Orthopedics,Completed,73,1146,787.09,0
+910,P0090,2025-05-30,Pediatrics,Completed,15,254,232.46,0
+911,P0283,2025-07-20,Primary Care,Completed,19,277,0,1
+912,P0301,2025-12-23,Primary Care,Completed,58,538,450.94,0
+913,P0431,2025-12-16,Neurology,No-show,,0,0,0
+914,P0238,2025-08-16,Cardiology,Completed,71,248,0,1
+915,P0498,2025-11-27,Orthopedics,Completed,72,822,728.33,0
+916,P0176,2025-10-08,Pediatrics,Completed,38,1281,1136,0
+917,P0362,2025-04-27,Pediatrics,Completed,41,710,471.58,0
+918,P0180,2025-08-22,Primary Care,Completed,24,449,330.27,0
+919,P0379,2025-03-24,Primary Care,Completed,28,768,600.78,0
+920,P0460,2025-04-16,Neurology,Completed,74,769,533.98,0
+921,P0149,2025-03-25,Neurology,Completed,63,171,136.77,0
+922,P0303,2025-06-13,Primary Care,Completed,65,1238,927.74,0
+923,P0347,2025-05-29,Neurology,Completed,19,1277,1183.38,0
+924,P0026,2025-09-03,Cardiology,Completed,56,1248,0,1
+925,P0200,2025-11-13,Primary Care,Completed,72,309,257.23,0
+926,P0688,2025-04-24,Orthopedics,Completed,16,291,228.04,0
+927,P0058,2025-09-20,Pediatrics,Completed,51,770,618.67,0
+928,P0292,2025-07-23,Primary Care,Completed,49,995,758.04,0
+929,P0090,2025-06-29,Orthopedics,No-show,,0,0,0
+930,P0435,2025-04-21,Pediatrics,Completed,58,971,715.23,0
+931,P0538,2025-03-13,Neurology,Completed,47,414,328.05,0
+932,P0655,2025-02-03,Neurology,Completed,39,301,0,1
+933,P0191,2025-08-01,Primary Care,Completed,53,1283,886.65,0
+934,P0573,2025-05-29,Neurology,Completed,64,738,546.99,0
+935,P0652,2025-04-25,Cardiology,Completed,65,435,407.51,0
+936,P0030,2025-03-05,Orthopedics,Completed,20,1127,950.55,0
+937,P0371,2025-05-22,Pediatrics,No-show,,0,0,0
+938,P0123,2025-10-25,Pediatrics,Completed,52,648,513.74,0
+939,P0328,2025-09-20,Neurology,Completed,64,651,434.58,0
+940,P0365,2025-12-21,Primary Care,Completed,11,228,176.89,0
+941,P0188,2025-05-29,Orthopedics,Completed,17,277,243.74,0
+942,P0309,2025-11-03,Primary Care,Completed,39,767,656.16,0
+943,P0141,2025-12-17,Orthopedics,Completed,71,1307,905.9,0
+944,P0105,2025-05-25,Orthopedics,Completed,32,963,889.08,0
+945,P0539,2025-03-21,Neurology,Completed,73,505,412.89,0
+946,P0120,2025-12-31,Neurology,Completed,21,353,326.46,0
+947,P0612,2025-01-09,Pediatrics,Completed,71,862,674.59,0
+948,P0132,2025-06-25,Primary Care,Completed,23,178,122.03,0
+949,P0115,2025-12-19,Primary Care,Completed,14,549,369.8,0
+950,P0676,2025-01-10,Pediatrics,Completed,70,207,136.59,0
+951,P0309,2025-10-31,Cardiology,Completed,6,638,0,1
+952,P0205,2025-02-19,Cardiology,No-show,,0,0,0
+953,P0594,2025-04-05,Orthopedics,Completed,49,418,389.81,0
+954,P0628,2025-06-30,Primary Care,Cancelled,,0,0,0
+955,P0542,2025-05-04,Neurology,Completed,32,322,283.03,0
+956,P0102,2025-04-09,Orthopedics,Completed,32,1220,0,1
+957,P0110,2025-09-16,Pediatrics,Completed,28,1327,1130.68,0
+958,P0322,2025-07-01,Pediatrics,Completed,20,1173,802.16,0
+959,P0571,2025-08-27,Cardiology,Completed,10,1135,977.71,0
+960,P0320,2025-02-12,Orthopedics,Completed,61,908,753.75,0
+961,P0488,2025-04-26,Neurology,Completed,52,996,668.2,0
+962,P0108,2025-04-02,Cardiology,No-show,,0,0,0
+963,P0405,2025-07-22,Pediatrics,Completed,56,294,0,1
+964,P0173,2025-12-22,Neurology,No-show,,0,0,0
+965,P0610,2025-02-03,Orthopedics,No-show,,0,0,0
+966,P0596,2025-07-26,Cardiology,Completed,39,989,725.49,0
+967,P0524,2025-11-26,Pediatrics,Completed,40,1355,1282.18,0
+968,P0138,2025-03-17,Pediatrics,Completed,8,633,455.28,0
+969,P0028,2025-02-20,Cardiology,Cancelled,,0,0,0
+970,P0099,2025-04-02,Pediatrics,Completed,14,789,660.07,0
+971,P0503,2025-12-05,Neurology,Completed,69,1074,911.43,0
+972,P0033,2025-05-14,Neurology,Completed,60,1227,1148.19,0
+973,P0182,2025-03-02,Pediatrics,Completed,43,890,588.11,0
+974,P0113,2025-12-28,Primary Care,Completed,67,395,302.86,0
+975,P0161,2025-12-04,Neurology,Completed,69,1291,1056.91,0
+976,P0362,2025-01-29,Pediatrics,Completed,41,1330,1110.66,0
+977,P0598,2025-06-14,Cardiology,Completed,8,212,161.1,0
+978,P0360,2025-11-17,Orthopedics,Completed,12,996,754.18,0
+979,P0068,2025-12-05,Primary Care,Completed,44,759,700.65,0
+980,P0433,2025-02-28,Orthopedics,Completed,70,1222,963.27,0
+981,P0387,2025-08-04,Orthopedics,Completed,54,1081,1022.33,0
+982,P0692,2025-06-15,Neurology,Completed,31,1120,0,1
+983,P0447,2025-06-22,Pediatrics,Completed,30,815,602.98,0
+984,P0295,2025-09-12,Cardiology,Cancelled,,0,0,0
+985,P0095,2025-05-16,Cardiology,Completed,17,1294,928.79,0
+986,P0215,2025-10-31,Orthopedics,Completed,49,1280,1014.5,0
+987,P0205,2025-02-09,Orthopedics,Completed,58,734,596,0
+988,P0020,2025-07-25,Orthopedics,Completed,71,1048,853.35,0
+989,P0630,2025-04-06,Neurology,Completed,60,1077,906.16,0
+990,P0308,2025-10-17,Cardiology,Completed,60,866,625.35,0
+991,P0650,2025-07-30,Orthopedics,Cancelled,,0,0,0
+992,P0616,2025-04-15,Pediatrics,Completed,35,707,513.94,0
+993,P0318,2025-07-27,Primary Care,Completed,64,513,0,1
+994,P0038,2025-09-06,Neurology,No-show,,0,0,0
+995,P0675,2025-04-14,Primary Care,Completed,75,179,159.5,0
+996,P0021,2025-04-01,Cardiology,No-show,,0,0,0
+997,P0417,2025-01-29,Cardiology,Completed,51,730,671.73,0
+998,P0513,2025-12-10,Cardiology,Completed,20,407,334.27,0
+999,P0258,2025-09-25,Neurology,No-show,,0,0,0
+1000,P0599,2025-09-12,Cardiology,Completed,54,370,275.29,0
+1001,P0451,2025-05-01,Pediatrics,Completed,57,338,318.05,0
+1002,P0325,2025-05-11,Neurology,Completed,74,1212,1132.75,0
+1003,P0372,2025-08-05,Pediatrics,Completed,65,688,640.59,0
+1004,P0679,2025-07-08,Orthopedics,Completed,11,1360,0,1
+1005,P0372,2025-12-20,Primary Care,Completed,20,907,850.35,0
+1006,P0403,2025-10-01,Primary Care,Cancelled,,0,0,0
+1007,P0165,2025-05-11,Orthopedics,Completed,61,602,546.51,0
+1008,P0417,2025-11-20,Orthopedics,Cancelled,,0,0,0
+1009,P0504,2025-01-18,Orthopedics,Cancelled,,0,0,0
+1010,P0433,2025-08-30,Pediatrics,No-show,,0,0,0
+1011,P0431,2025-02-21,Primary Care,Completed,75,1156,0,1
+1012,P0455,2025-06-17,Pediatrics,Completed,22,226,159.36,0
+1013,P0162,2025-01-02,Pediatrics,Completed,36,745,502.63,0
+1014,P0328,2025-09-22,Primary Care,Cancelled,,0,0,0
+1015,P0178,2025-08-20,Pediatrics,Cancelled,,0,0,0
+1016,P0204,2025-12-18,Neurology,Cancelled,,0,0,0
+1017,P0585,2025-02-13,Pediatrics,Completed,33,925,863.42,0
+1018,P0642,2025-01-11,Cardiology,No-show,,0,0,0
+1019,P0173,2025-04-28,Cardiology,No-show,,0,0,0
+1020,P0377,2025-01-26,Pediatrics,Completed,26,1349,912.89,0
+1021,P0465,2025-10-18,Cardiology,Completed,68,1196,1107.49,0
+1022,P0273,2025-03-02,Primary Care,Completed,41,510,455.95,0
+1023,P0290,2025-09-11,Pediatrics,Completed,29,543,515.07,0
+1024,P0269,2025-08-03,Primary Care,Completed,35,418,0,1
+1025,P0663,2025-11-13,Pediatrics,No-show,,0,0,0
+1026,P0408,2025-08-23,Cardiology,Completed,32,392,369.39,0
+1027,P0571,2025-07-16,Pediatrics,Completed,12,644,0,1
+1028,P0363,2025-01-27,Orthopedics,No-show,,0,0,0
+1029,P0517,2025-11-07,Neurology,Completed,53,213,0,1
+1030,P0595,2025-06-04,Pediatrics,Completed,27,390,318.97,0
+1031,P0325,2025-05-14,Primary Care,Completed,72,814,561.31,0
+1032,P0131,2025-08-10,Primary Care,Completed,68,761,0,1
+1033,P0270,2025-05-24,Orthopedics,No-show,,0,0,0
+1034,P0504,2025-11-10,Orthopedics,Completed,24,1012,753.6,0
+1035,P0188,2025-10-12,Pediatrics,Completed,9,424,0,1
+1036,P0507,2025-08-29,Orthopedics,Completed,10,1076,1020.65,0
+1037,P0469,2025-08-15,Orthopedics,No-show,,0,0,0
+1038,P0127,2025-09-10,Cardiology,Cancelled,,0,0,0
+1039,P0521,2025-06-28,Cardiology,Completed,39,701,491.04,0
+1040,P0427,2025-10-16,Neurology,Completed,14,128,105.12,0
+1041,P0698,2025-05-07,Pediatrics,Completed,20,793,0,1
+1042,P0084,2025-07-21,Orthopedics,Completed,63,337,234.6,0
+1043,P0045,2025-12-29,Pediatrics,Completed,62,671,437.32,0
+1044,P0057,2025-06-16,Neurology,Completed,14,219,160.94,0
+1045,P0409,2025-10-08,Neurology,Completed,16,936,675.81,0
+1046,P0670,2025-01-11,Primary Care,Completed,24,944,826.72,0
+1047,P0618,2025-03-03,Orthopedics,Completed,21,1005,931.14,0
+1048,P0502,2025-07-03,Cardiology,Cancelled,,0,0,0
+1049,P0433,2025-08-17,Pediatrics,Completed,52,1273,861.91,0
+1050,P0526,2025-11-11,Primary Care,Completed,48,992,0,1
+1051,P0663,2025-08-26,Primary Care,Completed,72,437,353.18,0
+1052,P0153,2025-02-12,Orthopedics,Completed,21,282,223.71,0
+1053,P0303,2025-12-17,Orthopedics,Cancelled,,0,0,0
+1054,P0423,2025-10-19,Cardiology,Completed,17,212,170.28,0
+1055,P0516,2025-08-26,Neurology,Completed,7,847,571.33,0
+1056,P0427,2025-02-28,Pediatrics,Completed,43,493,327.14,0
+1057,P0192,2025-06-10,Neurology,Completed,32,1041,759.43,0
+1058,P0445,2025-04-05,Cardiology,Completed,73,1357,1156.19,0
+1059,P0415,2025-01-10,Cardiology,Completed,67,147,116.59,0
+1060,P0692,2025-06-05,Neurology,Completed,55,1383,1178.51,0
+1061,P0193,2025-06-04,Cardiology,Completed,8,148,132.43,0
+1062,P0552,2025-04-18,Pediatrics,Completed,29,615,515.26,0
+1063,P0171,2025-02-14,Orthopedics,Completed,24,423,277.72,0
+1064,P0461,2025-12-26,Pediatrics,No-show,,0,0,0
+1065,P0342,2025-10-27,Primary Care,Completed,6,1286,987.03,0
+1066,P0593,2025-02-22,Pediatrics,No-show,,0,0,0
+1067,P0410,2025-11-02,Neurology,No-show,,0,0,0
+1068,P0500,2025-09-06,Neurology,Completed,34,1372,1264.33,0
+1069,P0664,2025-02-01,Neurology,Completed,58,1300,869.77,0
+1070,P0166,2025-08-31,Cardiology,Completed,41,830,648.12,0
+1071,P0348,2025-04-09,Pediatrics,Completed,64,595,491.65,0
+1072,P0690,2025-03-09,Orthopedics,Completed,51,919,827.03,0
+1073,P0495,2025-08-30,Primary Care,Completed,21,698,471.75,0
+1074,P0426,2025-03-30,Primary Care,Completed,68,1127,0,1
+1075,P0268,2025-06-05,Primary Care,Completed,50,216,163.65,0
+1076,P0066,2025-12-13,Primary Care,Completed,48,1151,0,1
+1077,P0349,2025-08-09,Cardiology,Completed,50,367,292.1,0
+1078,P0619,2025-01-24,Neurology,Completed,18,429,391.29,0
+1079,P0469,2025-12-28,Cardiology,No-show,,0,0,0
+1080,P0576,2025-02-26,Cardiology,Completed,10,1368,1278.01,0
+1081,P0161,2025-09-17,Cardiology,Completed,42,361,333.31,0
+1082,P0663,2025-12-29,Pediatrics,Completed,51,1140,774.96,0
+1083,P0007,2025-06-21,Primary Care,Completed,36,533,412.93,0
+1084,P0382,2025-08-31,Orthopedics,Completed,58,470,0,1
+1085,P0440,2025-07-04,Primary Care,Completed,57,1204,865.02,0
+1086,P0699,2025-07-29,Pediatrics,No-show,,0,0,0
+1087,P0072,2025-07-05,Cardiology,Completed,15,140,112.73,0
+1088,P0038,2025-06-23,Orthopedics,Completed,24,456,350.2,0
+1089,P0677,2025-10-22,Cardiology,No-show,,0,0,0
+1090,P0322,2025-09-24,Orthopedics,Completed,49,1253,1085.68,0
+1091,P0151,2025-01-05,Orthopedics,No-show,,0,0,0
+1092,P0634,2025-12-25,Pediatrics,Completed,61,540,452.15,0
+1093,P0415,2025-12-24,Orthopedics,Cancelled,,0,0,0
+1094,P0130,2025-04-12,Orthopedics,Completed,71,1220,1058.39,0
+1095,P0651,2025-10-04,Orthopedics,Completed,25,1167,941.07,0
+1096,P0265,2025-01-12,Cardiology,Cancelled,,0,0,0
+1097,P0062,2025-05-04,Orthopedics,Completed,52,1154,0,1
+1098,P0460,2025-05-13,Neurology,Completed,43,217,202.33,0
+1099,P0580,2025-10-21,Cardiology,Completed,73,603,570.86,0
+1100,P0587,2025-11-01,Primary Care,Completed,22,702,627.96,0
+1101,P0370,2025-07-13,Neurology,Completed,63,335,276.28,0
+1102,P0064,2025-02-20,Primary Care,Completed,59,963,0,1
+1103,P0603,2025-03-08,Pediatrics,Completed,71,279,225.4,0
+1104,P0502,2025-07-22,Orthopedics,Completed,58,987,845.57,0
+1105,P0526,2025-03-25,Primary Care,Completed,72,1112,765.96,0
+1106,P0379,2025-03-02,Primary Care,Completed,20,186,173.58,0
+1107,P0157,2025-11-05,Pediatrics,Completed,20,876,579.99,0
+1108,P0498,2025-07-10,Orthopedics,No-show,,0,0,0
+1109,P0313,2025-01-15,Primary Care,Completed,41,1327,1235.5,0
+1110,P0561,2025-04-21,Primary Care,Completed,49,1121,0,1
+1111,P0346,2025-02-04,Cardiology,Completed,53,1293,1015.93,0
+1112,P0461,2025-09-01,Neurology,Completed,62,403,317.68,0
+1113,P0239,2025-03-18,Orthopedics,Completed,55,1399,1081.27,0
+1114,P0170,2025-06-23,Neurology,Completed,8,1027,866.56,0
+1115,P0634,2025-10-20,Orthopedics,Completed,74,373,251.98,0
+1116,P0488,2025-10-23,Cardiology,No-show,,0,0,0
+1117,P0211,2025-09-15,Cardiology,Completed,36,1209,792.73,0
+1118,P0047,2025-12-28,Neurology,Completed,67,1212,933.89,0
+1119,P0541,2025-01-12,Orthopedics,Completed,45,969,0,1
+1120,P0188,2025-07-15,Orthopedics,Completed,37,323,237.6,0
+1121,P0334,2025-02-15,Primary Care,Completed,28,954,636.96,0
+1122,P0332,2025-01-14,Cardiology,Completed,38,322,249.18,0
+1123,P0505,2025-07-12,Cardiology,Completed,70,610,503.74,0
+1124,P0326,2025-09-16,Pediatrics,No-show,,0,0,0
+1125,P0649,2025-08-26,Neurology,Completed,34,1111,0,1
+1126,P0569,2025-01-10,Orthopedics,Completed,21,1320,955.54,0
+1127,P0146,2025-06-05,Neurology,Completed,52,291,232.84,0
+1128,P0569,2025-10-04,Primary Care,Completed,62,1220,1144.85,0
+1129,P0001,2025-01-22,Cardiology,Completed,12,1391,1309.8,0
+1130,P0218,2025-09-04,Orthopedics,Completed,70,898,810.65,0
+1131,P0405,2025-05-25,Cardiology,Completed,20,1213,897.85,0
+1132,P0216,2025-03-13,Neurology,No-show,,0,0,0
+1133,P0699,2025-11-09,Neurology,No-show,,0,0,0
+1134,P0280,2025-06-25,Orthopedics,No-show,,0,0,0
+1135,P0137,2025-05-06,Orthopedics,Completed,5,1061,794.2,0
+1136,P0501,2025-11-08,Pediatrics,Completed,55,139,107.58,0
+1137,P0688,2025-10-03,Cardiology,Completed,61,278,255.14,0
+1138,P0182,2025-12-11,Cardiology,Completed,6,890,674.08,0
+1139,P0021,2025-03-05,Pediatrics,Completed,40,515,368.97,0
+1140,P0227,2025-12-15,Orthopedics,Completed,34,1376,1228.11,0
+1141,P0215,2025-09-10,Orthopedics,Completed,5,1129,973.3,0
+1142,P0566,2025-04-11,Pediatrics,Completed,29,688,549.16,0
+1143,P0132,2025-12-04,Neurology,Completed,13,1354,906.65,0
+1144,P0536,2025-03-07,Orthopedics,No-show,,0,0,0
+1145,P0695,2025-05-21,Primary Care,Cancelled,,0,0,0
+1146,P0438,2025-09-30,Neurology,Completed,11,1267,824.29,0
+1147,P0125,2025-06-15,Pediatrics,Cancelled,,0,0,0
+1148,P0230,2025-12-15,Neurology,Completed,11,860,570.21,0
+1149,P0200,2025-05-23,Pediatrics,Completed,47,767,0,1
+1150,P0077,2025-02-11,Neurology,Completed,36,582,452.3,0
+1151,P0492,2025-04-11,Primary Care,Completed,60,248,168.4,0
+1152,P0485,2025-01-13,Neurology,Completed,35,804,582.21,0
+1153,P0243,2025-06-24,Cardiology,Cancelled,,0,0,0
+1154,P0088,2025-02-07,Neurology,Completed,12,315,259.46,0
+1155,P0453,2025-01-18,Pediatrics,Completed,12,253,169.16,0
+1156,P0058,2025-06-04,Neurology,Completed,11,254,0,1
+1157,P0614,2025-05-31,Pediatrics,Completed,6,1384,996.39,0
+1158,P0348,2025-08-21,Pediatrics,Completed,8,996,832.43,0
+1159,P0013,2025-08-21,Neurology,Completed,13,514,0,1
+1160,P0522,2025-10-31,Primary Care,No-show,,0,0,0
+1161,P0046,2025-05-12,Orthopedics,Completed,12,1391,1005.62,0
+1162,P0319,2025-03-07,Orthopedics,Completed,74,1170,1025.29,0
+1163,P0009,2025-03-16,Primary Care,Completed,71,1355,1030.68,0
+1164,P0056,2025-10-28,Primary Care,Completed,59,1158,947.05,0
+1165,P0207,2025-06-26,Primary Care,No-show,,0,0,0
+1166,P0615,2025-02-05,Orthopedics,Completed,47,1094,1033.37,0
+1167,P0429,2025-10-24,Neurology,No-show,,0,0,0
+1168,P0655,2025-06-18,Primary Care,Completed,33,206,190.75,0
+1169,P0340,2025-12-21,Primary Care,Completed,53,556,483.93,0
+1170,P0031,2025-04-16,Pediatrics,Completed,19,133,89.39,0
+1171,P0031,2025-03-14,Orthopedics,Completed,30,1319,999.77,0
+1172,P0568,2025-04-12,Orthopedics,Completed,36,656,493.28,0
+1173,P0694,2025-04-02,Primary Care,Completed,22,656,430.53,0
+1174,P0382,2025-07-14,Cardiology,Completed,26,550,397.12,0
+1175,P0067,2025-09-27,Neurology,Cancelled,,0,0,0
+1176,P0195,2025-03-02,Primary Care,Cancelled,,0,0,0
+1177,P0652,2025-04-09,Neurology,Completed,36,886,690.07,0
+1178,P0254,2025-01-24,Neurology,Completed,11,1216,844.6,0
+1179,P0599,2025-11-19,Orthopedics,Cancelled,,0,0,0
+1180,P0172,2025-09-08,Primary Care,Completed,70,1083,903.73,0
+1181,P0383,2025-07-18,Neurology,Completed,72,1182,882.42,0
+1182,P0654,2025-12-22,Pediatrics,Completed,9,1133,934,0
+1183,P0241,2025-04-17,Primary Care,Cancelled,,0,0,0
+1184,P0384,2025-07-22,Primary Care,Completed,37,892,830.14,0
+1185,P0236,2025-10-09,Cardiology,Completed,10,292,235.25,0
+1186,P0377,2025-08-27,Neurology,Completed,68,992,773.51,0
+1187,P0078,2025-06-12,Orthopedics,Completed,50,487,355.36,0
+1188,P0660,2025-02-12,Orthopedics,Cancelled,,0,0,0
+1189,P0074,2025-02-10,Orthopedics,No-show,,0,0,0
+1190,P0310,2025-07-04,Cardiology,Completed,40,803,601.26,0
+1191,P0557,2025-04-08,Neurology,No-show,,0,0,0
+1192,P0414,2025-05-14,Cardiology,Completed,56,697,616.8,0
+1193,P0408,2025-10-24,Cardiology,Completed,34,1169,1093.54,0
+1194,P0480,2025-04-27,Primary Care,Completed,64,1176,959.36,0
+1195,P0428,2025-06-24,Cardiology,Completed,31,504,470.02,0
+1196,P0143,2025-08-13,Pediatrics,Cancelled,,0,0,0
+1197,P0364,2025-10-23,Primary Care,Completed,48,139,117.82,0
+1198,P0307,2025-04-26,Pediatrics,Completed,46,946,810.87,0
+1199,P0339,2025-10-28,Cardiology,Completed,55,185,128.78,0
+1200,P0396,2025-07-15,Primary Care,No-show,,0,0,0
