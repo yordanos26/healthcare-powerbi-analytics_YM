@@ -1,0 +1,23 @@
+// Create each measure separately in Power BI Desktop.
+Encounters = COUNTROWS(Encounters)
+Unique Patients = DISTINCTCOUNT(Encounters[PatientID])
+Completed Visits = CALCULATE([Encounters], Encounters[Status] = "Completed")
+No Shows = CALCULATE([Encounters], Encounters[Status] = "No-show")
+Cancelled Visits = CALCULATE([Encounters], Encounters[Status] = "Cancelled")
+No Show Rate = DIVIDE([No Shows], [Encounters])
+Completion Rate = DIVIDE([Completed Visits], [Encounters])
+Total Charges = SUM(Encounters[Charges])
+Total Payments = SUM(Encounters[Payments])
+Denied Claims = SUM(Encounters[Denied])
+Denial Rate = DIVIDE([Denied Claims], [Completed Visits])
+Average Wait = AVERAGE(Encounters[WaitMinutes])
+Median Wait = MEDIAN(Encounters[WaitMinutes])
+Payment to Charge Ratio = DIVIDE([Total Payments], [Total Charges])
+Charge Payment Gap = [Total Charges] - [Total Payments]
+Payments per Completed Visit = DIVIDE([Total Payments], [Completed Visits])
+Long Wait Visits = CALCULATE([Completed Visits], Encounters[WaitMinutes] > 30)
+Long Wait Rate = DIVIDE([Long Wait Visits], [Completed Visits])
+// New calculated table:
+Calendar = CALENDAR(MIN(Encounters[Date]), MAX(Encounters[Date]))
+// New calculated column in Calendar:
+Month = FORMAT('Calendar'[Date], "YYYY-MM")
